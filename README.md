@@ -1,12 +1,18 @@
 # Ultimate Chat Bot – Downloads (Beta)
 
+**[Deutsch](#deutsch) · [English](#english)**
+
+---
+
+## Deutsch
+
 Ultimate Chat Bot ist ein Twitch-Chatbot für Windows, der komplett auf deinem PC läuft: Befehle, Moderation,
 Watchtime, Alerts und Widgets für OBS, Community-Spiele, Statistiken und optional KI.
 
 > **Beta:** Die App ist noch vor Version 1.0. Es kann noch Fehler geben. Mach regelmäßig Sicherungen (macht die App
 > auch selbst einmal am Tag).
 
-## Installieren
+### Installieren
 
 1. Rechts unter **Releases** die neueste Version öffnen.
 2. `Ultimate-Chat-Bot-Setup-<Version>.exe` herunterladen und starten.
@@ -16,3 +22,25 @@ Watchtime, Alerts und Widgets für OBS, Community-Spiele, Statistiken und option
 Updates findet die App danach von selbst (Einstellungen → Updates).
 
 Dieses Projekt enthält nur die fertigen Installer, keinen Quellcode.
+
+---
+
+## English
+
+Ultimate Chat Bot is a Twitch chat bot for Windows that runs entirely on your PC: commands, moderation,
+watch time, alerts and widgets for OBS, community games, statistics and optional AI.
+
+> **Beta:** The app is still before version 1.0. There may still be bugs. Make regular backups (the app also does
+> this on its own once a day).
+
+### Installation
+
+1. Open the latest version under **Releases** on the right.
+2. Download `Ultimate-Chat-Bot-Setup-<version>.exe` and run it.
+3. Windows may show "Windows protected your PC" because the app is not code-signed (signing costs money):
+   click **More info → Run anyway**.
+
+After that, the app finds updates on its own (Settings → Updates). The app itself can be switched to English in
+the settings.
+
+This project only contains the finished installers, no source code.
