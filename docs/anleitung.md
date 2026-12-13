@@ -94,7 +94,7 @@ Was bei einer Einlösung passieren soll (Ton, Szene, Licht …), stellst du unte
 
 Ein Ablauf ist „Wenn …, dann …“: z. B. wenn jemand die Belohnung „Hydrate“ einlöst, dann Ton abspielen und Chat-Nachricht schreiben.  
 Auslöser: Ereignis, Chat-Befehl, Tastenkürzel, Streamstart/-ende oder ein Knopf (auch für das Stream Deck).  
-Geräte: Discord, Philips Hue, Govee, VTube Studio und Voicemod – jeweils mit eigener Einrichtung auf der Seite.
+Geräte: Philips Hue, Govee und Voicemod richtest du auf dieser Seite ein. Discord und VTube Studio haben eigene Seiten unter „Verbindungen“; in Abläufen nutzt du sie als Schritt.
 
 ![Abläufe & Geräte](images/de-flows.webp)
 
@@ -104,7 +104,8 @@ Geräte: Discord, Philips Hue, Govee, VTube Studio und Voicemod – jeweils mit 
 Dashboard – Überblick und Checkliste. Chat – Chat lesen, schreiben, moderieren.  
 Bot: Commands (eigene Befehle), Timer (Nachrichten in Abständen), Zitate, Zähler, KI (Antworten mit kostenloser KI).  
 Zuschauer: Moderation (Spam-Schutz, Mod-Protokoll, Shared Chat, Chat-Verlauf), Watchtime, Punkte und Ränge, Kanalpunkte, Community (Spiele, Giveaway, Shop, Warteschlange).  
-Stream & Overlays: Alerts, Widgets (Chat-, Ziel-, Countdown-Overlays), Overlay Studio (eigene Overlays), Sound & Musik (Songwünsche, Sounds), TTS (Vorlesen), OBS, Abläufe & Geräte.  
+Stream & Overlays: Alerts, Widgets (Chat-, Ziel-, Countdown-Overlays), Overlay Studio (eigene Overlays), Sound & Musik (Songwünsche, Sounds), TTS (Vorlesen).  
+Verbindungen: OBS, VTube Studio (Hotkeys bei Ereignissen), Discord (Live-Meldung, Clips, Zusammenfassung), Abläufe & Geräte (Wenn-dann-Abläufe, Lampen, Voicemod).  
 App: Statistiken (mit Stream-Zusammenfassung), Einstellungen, Hilfe.
 
 <a id="11"></a>

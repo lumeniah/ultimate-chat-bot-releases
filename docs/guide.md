@@ -94,7 +94,7 @@ What happens on a redemption (sound, scene, light …) is set up under “Flows 
 
 A flow is “when …, then …”: e.g. when someone redeems “Hydrate”, play a sound and write a chat message.  
 Triggers: event, chat command, hotkey, stream start/end or a button (also for the Stream Deck).  
-Devices: Discord, Philips Hue, Govee, VTube Studio and Voicemod – each with its own setup on the page.
+Devices: Philips Hue, Govee and Voicemod are set up on this page. Discord and VTube Studio have their own pages under “Connections”; in flows you use them as steps.
 
 ![Flows & devices](images/en-flows.webp)
 
@@ -104,7 +104,8 @@ Devices: Discord, Philips Hue, Govee, VTube Studio and Voicemod – each with it
 Dashboard – overview and checklist. Chat – read, write, moderate.  
 Bot: Commands (own commands), Timers (messages at intervals), Quotes, Counters, AI (replies with free AI).  
 Viewers: Moderation (spam protection, mod log, Shared Chat, chat history), Watchtime, Points & ranks, Channel points, Community (games, giveaway, shop, queue).  
-Stream & overlays: Alerts, Widgets (chat, goal, countdown overlays), Overlay Studio (own overlays), Sound & music (song requests, sounds), TTS (read aloud), OBS, Flows & devices.  
+Stream & overlays: Alerts, Widgets (chat, goal, countdown overlays), Overlay Studio (own overlays), Sound & music (song requests, sounds), TTS (read aloud).  
+Connections: OBS, VTube Studio (hotkeys on events), Discord (live post, clips, summary), Flows & devices (when-then flows, lights, Voicemod).  
 App: Statistics (with stream summary), Settings, Help.
 
 <a id="11"></a>
