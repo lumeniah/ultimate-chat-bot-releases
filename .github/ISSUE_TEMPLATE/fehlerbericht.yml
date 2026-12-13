@@ -1,0 +1,27 @@
+name: Fehler melden / Report a bug
+description: Etwas funktioniert nicht in Ultimate Chat Bot. / Something does not work in Ultimate Chat Bot.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Bitte schreibe hier **keine** Passwörter, Tokens oder Schlüssel hinein. Alles hier ist öffentlich sichtbar.
+        Thanks! Please do **not** put passwords, tokens or keys here. Everything here is publicly visible.
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Was hast du gemacht, was hast du erwartet, was kam stattdessen? / What did you do, what did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Fehlerbericht aus der App / Error report from the app
+      description: In der App unter Hilfe → Fehlerbericht → „Auf GitHub melden“ wird er kopiert. Hier mit Strg+V einfügen. / In the app under Help → Error report → "Report on GitHub" it is copied. Paste it here with Ctrl+V.
+      render: markdown
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: z. B. / e.g. 0.15.0
