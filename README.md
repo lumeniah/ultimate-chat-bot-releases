@@ -21,7 +21,7 @@ Watchtime, Alerts und Widgets für OBS, Community-Spiele, Statistiken und option
 
 Updates findet die App danach von selbst (Einstellungen → Updates).
 
-**[Anleitung mit Bildern](docs/anleitung.md)** · **[Fehler melden](https://github.com/lumeniah/ultimate-chat-bot-releases/issues/new?template=fehlerbericht.yml)** (in der App: Hilfe → Fehlerbericht)
+**[Anleitung mit Bildern](docs/anleitung.md)** · **[Datenschutz](docs/datenschutz.md)** · **[Lizenz](LICENSE.txt)** · **[Fehler melden](https://github.com/lumeniah/ultimate-chat-bot-releases/issues/new?template=fehlerbericht.yml)** (in der App: Hilfe → Fehlerbericht)
 
 Dieses Projekt enthält nur die fertigen Installer, keinen Quellcode.
 
@@ -45,6 +45,6 @@ watch time, alerts and widgets for OBS, community games, statistics and optional
 After that, the app finds updates on its own (Settings → Updates). The app itself can be switched to English in
 the settings.
 
-**[Guide with pictures](docs/guide.md)** · **[Report a bug](https://github.com/lumeniah/ultimate-chat-bot-releases/issues/new?template=fehlerbericht.yml)** (in the app: Help → Error report)
+**[Guide with pictures](docs/guide.md)** · **[Privacy](docs/privacy.md)** · **[License](LICENSE.txt)** · **[Report a bug](https://github.com/lumeniah/ultimate-chat-bot-releases/issues/new?template=fehlerbericht.yml)** (in the app: Help → Error report)
 
 This project only contains the finished installers, no source code.

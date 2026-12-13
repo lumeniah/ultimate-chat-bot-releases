@@ -1,0 +1,79 @@
+Ultimate Chat Bot – Lizenz (Freeware)
+Copyright © 2026 lumeniah. Alle Rechte vorbehalten.
+
+1. Nutzung
+Du darfst Ultimate Chat Bot kostenlos nutzen, privat und in deinen Streams, auch in Streams, mit denen du Geld verdienst (Abos, Bits, Spenden, Werbung).
+
+2. Was nicht erlaubt ist
+- Die App oder Teile davon verkaufen, vermieten oder gegen Geld anbieten.
+- Die App verändern, dekompilieren, entschlüsseln oder Teile davon in andere Programme übernehmen, soweit das Gesetz es nicht ausdrücklich erlaubt.
+- Die App unter einem anderen Namen oder als eigenes Werk ausgeben, Hinweise auf den Urheber oder diese Lizenz entfernen.
+
+3. Weitergeben
+Am besten teilst du den Link zum offiziellen Download: https://github.com/lumeniah/ultimate-chat-bot-releases/releases
+Weitergeben darfst du nur den unveränderten Installer, kostenlos und zusammen mit dieser Lizenz.
+
+4. Deine Daten
+Was du mit der App erstellst (Befehle, Overlays, Texte, Einstellungen) und die gespeicherten Daten gehören dir. Die App schickt keine Daten an den Entwickler (siehe „Datenschutz“ in der App).
+
+5. Keine Gewährleistung
+Die App wird kostenlos und so, wie sie ist, bereitgestellt (Beta-Version). Soweit das Gesetz es erlaubt, gibt es keine Gewährleistung und keine Haftung für Schäden, Datenverlust, Ausfälle im Stream oder Probleme mit Twitch oder anderen Diensten. Die Haftung für Vorsatz, grobe Fahrlässigkeit und Schäden an Leben, Körper oder Gesundheit bleibt unberührt.
+
+6. Andere Dienste und Komponenten
+Für Twitch, KI-Anbieter, Discord und andere Dienste gelten deren eigene Bedingungen. Die App enthält Komponenten anderer Hersteller; für sie gelten ihre eigenen Lizenzen (siehe „Lizenzen der Komponenten“).
+
+Ultimate Chat Bot ist kein Produkt von Twitch und steht in keiner Verbindung zu Twitch.
+
+Diese Lizenz ist eine Vorlage und keine Rechtsberatung.
+
+----------------------------------------
+
+Ultimate Chat Bot – License (freeware)
+Copyright © 2026 lumeniah. All rights reserved.
+
+1. Use
+You may use Ultimate Chat Bot for free, privately and in your streams, including streams that earn money (subs, bits, donations, ads).
+
+2. What is not allowed
+- Selling, renting or offering the app or parts of it for money.
+- Modifying, decompiling or decrypting the app, or taking parts of it into other programs, except where the law expressly allows it.
+- Presenting the app under another name or as your own work, or removing notes about the author or this license.
+
+3. Sharing
+Best share the link to the official download: https://github.com/lumeniah/ultimate-chat-bot-releases/releases
+You may only pass on the unmodified installer, free of charge and together with this license.
+
+4. Your data
+What you create with the app (commands, overlays, texts, settings) and the stored data belong to you. The app sends no data to the developer (see "Privacy" in the app).
+
+5. No warranty
+The app is provided free of charge and as is (beta version). To the extent permitted by law, there is no warranty and no liability for damage, data loss, stream outages or problems with Twitch or other services. Liability for intent, gross negligence and injury to life, body or health remains unaffected.
+
+6. Other services and components
+Twitch, AI providers, Discord and other services have their own terms. The app contains components by other makers; their own licenses apply to them (see "Component licenses").
+
+Ultimate Chat Bot is not a Twitch product and is not affiliated with Twitch.
+
+This license is a template and not legal advice.
+
+----------------------------------------
+
+Lizenzen der Komponenten / Component licenses
+
+In der App enthalten / Included in the app:
+- Electron (MIT) mit Chromium (BSD-3-Clause und weitere) und Node.js (MIT) – https://www.electronjs.org
+- React, React DOM (MIT) – https://react.dev
+- Prisma ORM (Apache-2.0) – https://www.prisma.io
+- libSQL Client (MIT) – https://github.com/tursodatabase/libsql-client-ts
+- electron-updater (MIT) – https://github.com/electron-userland/electron-builder
+- openai (Apache-2.0) – https://github.com/openai/openai-node
+- ws (MIT) – https://github.com/websockets/ws
+- jQuery (MIT), für eigene Overlay-Widgets / for custom overlay widgets – https://jquery.com
+
+Nur auf Wunsch heruntergeladen (Vorlesestimmen) / Only downloaded on request (reading voices):
+- Piper (MIT) – https://github.com/rhasspy/piper
+- espeak-ng (GPL-3.0-or-later), im Piper-Paket enthalten / included in the Piper package – https://github.com/espeak-ng/espeak-ng
+- ONNX Runtime (MIT), im Piper-Paket enthalten / included in the Piper package – https://onnxruntime.ai
+- Piper-Stimmen: jede Stimme hat ihre eigene Lizenz (siehe MODEL_CARD der Stimme) / Piper voices: each voice has its own license (see the voice's MODEL_CARD) – https://huggingface.co/rhasspy/piper-voices
+
+Die vollständigen Lizenztexte stehen bei den jeweiligen Projekten. / The full license texts are available from each project.

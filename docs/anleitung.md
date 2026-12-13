@@ -114,6 +114,8 @@ App: Statistiken (mit Stream-Zusammenfassung), Einstellungen, Hilfe.
 Der Bot antwortet nicht? Ist der Chat verbunden (Dashboard) und der Bot Moderator? Sind „Befehle“ eingeschaltet?  
 Das Overlay bleibt in OBS leer? Läuft der Overlay-Server (Alerts-Seite)? Stimmt die Adresse? Klicke in OBS bei der Quelle auf „Aktualisieren“.  
 Ein „!“ bei Einstellungen? Ein Konto braucht neue Rechte – dort auf „Neu verbinden“ klicken.  
-Wo sind meine Daten? Alles bleibt auf deinem PC. Unter Einstellungen → Datensicherung siehst du die Sicherungen.  
+Wo sind meine Daten? Alles bleibt auf deinem PC (Einzelheiten unter „Datenschutz“ auf dieser Seite). Unter Einstellungen → Datensicherung siehst du die Sicherungen und kannst jede wiederherstellen.  
+Neuer PC? Einstellungen → „Umzug auf einen neuen PC“.  
+Bot soll ohne Fenster weiterlaufen oder mit Windows starten? Einstellungen → „Fenster & Autostart“.  
 Etwas geht schief? Unten auf dieser Seite kannst du einen Fehlerbericht erstellen.
 

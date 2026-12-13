@@ -114,6 +114,8 @@ App: Statistics (with stream summary), Settings, Help.
 The bot doesn't reply? Is the chat connected (dashboard) and the bot a moderator? Are “commands” turned on?  
 The overlay stays empty in OBS? Is the overlay server running (Alerts page)? Is the address right? Click “Refresh” on the source in OBS.  
 An “!” at Settings? An account needs new permissions – click “Reconnect” there.  
-Where is my data? Everything stays on your PC. Settings → Backup shows the backups.  
+Where is my data? Everything stays on your PC (details under “Privacy” on this page). Settings → Backup shows the backups, and you can restore each one.  
+New PC? Settings → “Move to a new PC”.  
+Should the bot keep running without a window or start with Windows? Settings → “Window & autostart”.  
 Something goes wrong? At the bottom of this page you can create an error report.
 
