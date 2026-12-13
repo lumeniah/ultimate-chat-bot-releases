@@ -33,6 +33,7 @@ Die App gibt keine Daten an den Entwickler oder an Werbung weiter. Sie verbindet
 • BetterTTV, FrankerFaceZ und 7TV, wenn Drittanbieter-Emotes eingeschaltet sind (nur deine Kanal-ID)  
 • YouTube für Titel bei Songwünschen  
 • twitchinsights.net für die Liste bekannter Bots, wenn „Bekannte Bots“ eingeschaltet ist (nur Abruf der öffentlichen Liste)  
+• Spotify, wenn „Jetzt läuft“ über dein Spotify-Konto eingeschaltet ist (nur das gerade gespielte Lied; der Zugang liegt verschlüsselt auf deinem PC). Das Lesen aus der Spotify-App auf deinem PC sendet nichts.  
 • Hugging Face nur zum Herunterladen von Vorlesestimmen  
 • GitHub für die Update-Prüfung; ein Fehlerbericht geht nur dorthin, wenn du ihn selbst meldest  
 OBS, VTube Studio, Voicemod, Philips Hue und Govee laufen in deinem Heimnetz.
