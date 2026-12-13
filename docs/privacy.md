@@ -32,6 +32,7 @@ The app does not share data with the developer or with advertisers. It only conn
 • Discord if you enter a webhook (live message, clips, summary)  
 • BetterTTV, FrankerFaceZ and 7TV if third-party emotes are on (only your channel ID)  
 • YouTube for song request titles  
+• twitchinsights.net for the list of known bots, if “Known bots” is on (only the public list is fetched)  
 • Hugging Face only to download reading voices  
 • GitHub for the update check; an error report only goes there if you report it yourself  
 OBS, VTube Studio, Voicemod, Philips Hue and Govee run in your home network.
